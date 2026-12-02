@@ -112,7 +112,7 @@ notebook, checks passed.
    TBD: or run the Workflow.
 
 ## What I learned / what I would do next
-TBD, in your own words. Be specific.
+TBD
 
 ## Screenshots
-TBD: Workflow run, Delta table history, quality check results.
+TBD
